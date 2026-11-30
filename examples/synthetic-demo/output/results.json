@@ -1,0 +1,1988 @@
+{
+  "schema_version": "omniscan-recognition-report-v2",
+  "template_id": "synthetic-standard-30q-v1",
+  "source_image": "examples/synthetic-demo/synthetic_sheet.png",
+  "outcome": "review_required",
+  "candidate_id_decoding": {
+    "type": "complete",
+    "candidate_id": "104251",
+    "confidence": 0.9994600538400144,
+    "digits": [
+      "1",
+      "0",
+      "4",
+      "2",
+      "5",
+      "1"
+    ]
+  },
+  "candidate_identity": {
+    "status": "resolved",
+    "candidate_id": "104251",
+    "roll_number": "CS-2026-042",
+    "name": "Alex Smith",
+    "confidence": 0.9994600538400144
+  },
+  "evaluation": {
+    "schema_version": "omniscan-evaluation-report-v1",
+    "key_id": "key-synthetic-30q-v1",
+    "template_id": "synthetic-standard-30q-v1",
+    "outcome": "review_required",
+    "candidate": {
+      "status": "resolved",
+      "candidate_id": "104251",
+      "roll_number": "CS-2026-042",
+      "name": "Alex Smith",
+      "confidence": 0.9994600538400144
+    },
+    "total_questions": 30,
+    "evaluated_questions": 30,
+    "correct_count": 26,
+    "partially_correct_count": 0,
+    "incorrect_count": 2,
+    "unattempted_count": 1,
+    "multiple_marks_count": 0,
+    "ambiguous_count": 1,
+    "missing_response_count": 0,
+    "unkeyed_count": 0,
+    "review_required_count": 1,
+    "total_awarded_marks": "102.000",
+    "total_max_marks": "120.000",
+    "percentage": 85.0,
+    "questions": [
+      {
+        "question_id": "Q01",
+        "question_number": 1,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "B"
+        ],
+        "expected_options": [
+          "B"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q02",
+        "question_number": 2,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "C"
+        ],
+        "expected_options": [
+          "C"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q03",
+        "question_number": 3,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "A"
+        ],
+        "expected_options": [
+          "A"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q04",
+        "question_number": 4,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "D"
+        ],
+        "expected_options": [
+          "D"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q05",
+        "question_number": 5,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "B"
+        ],
+        "expected_options": [
+          "B"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q06",
+        "question_number": 6,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "A"
+        ],
+        "expected_options": [
+          "A"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q07",
+        "question_number": 7,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "C"
+        ],
+        "expected_options": [
+          "C"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q08",
+        "question_number": 8,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "D"
+        ],
+        "expected_options": [
+          "D"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q09",
+        "question_number": 9,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "B"
+        ],
+        "expected_options": [
+          "B"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q10",
+        "question_number": 10,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "A"
+        ],
+        "expected_options": [
+          "A"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q11",
+        "question_number": 11,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "C"
+        ],
+        "expected_options": [
+          "C"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q12",
+        "question_number": 12,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "D"
+        ],
+        "expected_options": [
+          "D"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q13",
+        "question_number": 13,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "A"
+        ],
+        "expected_options": [
+          "A"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q14",
+        "question_number": 14,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "B"
+        ],
+        "expected_options": [
+          "B"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q15",
+        "question_number": 15,
+        "question_type": "single_choice",
+        "recognition_status": "blank",
+        "selected_options": [],
+        "expected_options": [
+          "C"
+        ],
+        "evaluation_status": "unattempted",
+        "awarded_marks": "0.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q16",
+        "question_number": 16,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "D"
+        ],
+        "expected_options": [
+          "D"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q17",
+        "question_number": 17,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "A"
+        ],
+        "expected_options": [
+          "A"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q18",
+        "question_number": 18,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "B"
+        ],
+        "expected_options": [
+          "B"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q19",
+        "question_number": 19,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "C"
+        ],
+        "expected_options": [
+          "C"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q20",
+        "question_number": 20,
+        "question_type": "single_choice",
+        "recognition_status": "ambiguous",
+        "selected_options": [],
+        "expected_options": [
+          "A"
+        ],
+        "evaluation_status": "ambiguous",
+        "awarded_marks": "0.000",
+        "max_marks": "4.000",
+        "review_required": true,
+        "review_reason": "Candidate marks lack sufficient margin to determine intent"
+      },
+      {
+        "question_id": "Q21",
+        "question_number": 21,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "B"
+        ],
+        "expected_options": [
+          "B"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q22",
+        "question_number": 22,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "D"
+        ],
+        "expected_options": [
+          "D"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q23",
+        "question_number": 23,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "A"
+        ],
+        "expected_options": [
+          "A"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q24",
+        "question_number": 24,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "C"
+        ],
+        "expected_options": [
+          "C"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q25",
+        "question_number": 25,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "B"
+        ],
+        "expected_options": [
+          "B"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q26",
+        "question_number": 26,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "D"
+        ],
+        "expected_options": [
+          "D"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q27",
+        "question_number": 27,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "A"
+        ],
+        "expected_options": [
+          "B"
+        ],
+        "evaluation_status": "incorrect",
+        "awarded_marks": "-1.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q28",
+        "question_number": 28,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "C"
+        ],
+        "expected_options": [
+          "D"
+        ],
+        "evaluation_status": "incorrect",
+        "awarded_marks": "-1.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q29",
+        "question_number": 29,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "A"
+        ],
+        "expected_options": [
+          "A"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      },
+      {
+        "question_id": "Q30",
+        "question_number": 30,
+        "question_type": "single_choice",
+        "recognition_status": "selected",
+        "selected_options": [
+          "B"
+        ],
+        "expected_options": [
+          "B"
+        ],
+        "evaluation_status": "correct",
+        "awarded_marks": "4.000",
+        "max_marks": "4.000",
+        "review_required": false
+      }
+    ]
+  },
+  "summary": {
+    "total_questions": 30,
+    "selected_count": 28,
+    "blank_count": 1,
+    "multiple_count": 0,
+    "ambiguous_count": 1,
+    "review_required_count": 1,
+    "mean_confidence": 0.9666666666666667,
+    "bubble_counts": {
+      "total_bubbles": 120,
+      "filled_count": 28,
+      "blank_count": 90,
+      "uncertain_count": 2
+    }
+  },
+  "stage_timings": {
+    "geometry_resolution_us": 241,
+    "sampling_and_features_us": 156384,
+    "classification_us": 171,
+    "aggregation_us": 263,
+    "overlay_rendering_us": 34013,
+    "total_recognition_us": 191074
+  },
+  "responses": [
+    {
+      "question_id": "Q01",
+      "question_number": 1,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "B"
+        ]
+      },
+      "selected_options": [
+        "B"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q02",
+      "question_number": 2,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "C"
+        ]
+      },
+      "selected_options": [
+        "C"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q03",
+      "question_number": 3,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "A"
+        ]
+      },
+      "selected_options": [
+        "A"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q04",
+      "question_number": 4,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "D"
+        ]
+      },
+      "selected_options": [
+        "D"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q05",
+      "question_number": 5,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "B"
+        ]
+      },
+      "selected_options": [
+        "B"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "question_number": 6,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "A"
+        ]
+      },
+      "selected_options": [
+        "A"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q07",
+      "question_number": 7,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "C"
+        ]
+      },
+      "selected_options": [
+        "C"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q08",
+      "question_number": 8,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "D"
+        ]
+      },
+      "selected_options": [
+        "D"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q09",
+      "question_number": 9,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "B"
+        ]
+      },
+      "selected_options": [
+        "B"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q10",
+      "question_number": 10,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "A"
+        ]
+      },
+      "selected_options": [
+        "A"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q11",
+      "question_number": 11,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "C"
+        ]
+      },
+      "selected_options": [
+        "C"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q12",
+      "question_number": 12,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "D"
+        ]
+      },
+      "selected_options": [
+        "D"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q13",
+      "question_number": 13,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "A"
+        ]
+      },
+      "selected_options": [
+        "A"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q14",
+      "question_number": 14,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "B"
+        ]
+      },
+      "selected_options": [
+        "B"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q15",
+      "question_number": 15,
+      "question_type": "single_choice",
+      "status": "blank",
+      "state": {
+        "status": "blank"
+      },
+      "selected_options": [],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q16",
+      "question_number": 16,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "D"
+        ]
+      },
+      "selected_options": [
+        "D"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q17",
+      "question_number": 17,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "A"
+        ]
+      },
+      "selected_options": [
+        "A"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q18",
+      "question_number": 18,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "B"
+        ]
+      },
+      "selected_options": [
+        "B"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q19",
+      "question_number": 19,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "C"
+        ]
+      },
+      "selected_options": [
+        "C"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q20",
+      "question_number": 20,
+      "question_type": "single_choice",
+      "status": "ambiguous",
+      "state": {
+        "status": "ambiguous",
+        "value": "insufficient_margin"
+      },
+      "selected_options": [],
+      "confidence": 0.0,
+      "review_required": true,
+      "review_reason": "Candidate marks lack sufficient margin to determine intent",
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "uncertain",
+          "reason": "insufficient_margin",
+          "confidence": 0.0,
+          "review_recommended": true
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "uncertain",
+          "reason": "insufficient_margin",
+          "confidence": 0.0,
+          "review_recommended": true
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q21",
+      "question_number": 21,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "B"
+        ]
+      },
+      "selected_options": [
+        "B"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q22",
+      "question_number": 22,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "D"
+        ]
+      },
+      "selected_options": [
+        "D"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q23",
+      "question_number": 23,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "A"
+        ]
+      },
+      "selected_options": [
+        "A"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q24",
+      "question_number": 24,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "C"
+        ]
+      },
+      "selected_options": [
+        "C"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q25",
+      "question_number": 25,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "B"
+        ]
+      },
+      "selected_options": [
+        "B"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q26",
+      "question_number": 26,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "D"
+        ]
+      },
+      "selected_options": [
+        "D"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q27",
+      "question_number": 27,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "A"
+        ]
+      },
+      "selected_options": [
+        "A"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q28",
+      "question_number": 28,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "C"
+        ]
+      },
+      "selected_options": [
+        "C"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q29",
+      "question_number": 29,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "A"
+        ]
+      },
+      "selected_options": [
+        "A"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    },
+    {
+      "question_id": "Q30",
+      "question_number": 30,
+      "question_type": "single_choice",
+      "status": "selected",
+      "state": {
+        "status": "selected",
+        "value": [
+          "B"
+        ]
+      },
+      "selected_options": [
+        "B"
+      ],
+      "confidence": 1.0,
+      "review_required": false,
+      "review_reason": null,
+      "option_classifications": [
+        {
+          "label": "A",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "B",
+          "state": "filled",
+          "reason": "clear_filled",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "C",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        },
+        {
+          "label": "D",
+          "state": "blank",
+          "reason": "clear_blank",
+          "confidence": 1.0,
+          "review_recommended": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "omniscan-alignment-diagnostics-v1",
+  "input_image_path": "examples/synthetic-demo/synthetic_sheet.png",
+  "template_id": "synthetic-standard-30q-v1",
+  "template_path": "configs/templates/synthetic-standard-30q-v1.json",
+  "rectified_image_path": "examples/synthetic-demo/output\\rectified.png",
+  "outcome": "success",
+  "source_dimensions": [
+    2480,
+    3508
+  ],
+  "destination_dimensions": [
+    2480,
+    3508
+  ],
+  "candidate_count": 4,
+  "evaluated_group_count": 1,
+  "selected_group_score": 0.9999988893623396,
+  "orientation_resolution": "UprightPresumed",
+  "condition_number": 3.6131506068451262,
+  "fiducial_residual_rmse": 1.3470548566599271e-12,
+  "min_sheet_vanishing_distance_px": 1000000000.0,
+  "min_scan_corner_vanishing_distance_px": 1000000000.0,
+  "horizon_crosses_scan_margin": false,
+  "page_corners_outside_scan": true,
+  "out_of_bounds_corners": 3,
+  "sheet_extends_outside_source": true,
+  "interpolation_mode": "Bilinear",
+  "border_mode": "Constant(255)",
+  "stage_timings": {
+    "validation_us": 51,
+    "binarization_us": 215344,
+    "detection_us": 155140,
+    "grouping_us": 63,
+    "correspondence_us": 39,
+    "homography_us": 205,
+    "verification_us": 20,
+    "rectification_us": 25490,
+    "total_us": 396392
+  },
+  "total_latency_us": 396392,
+  "total_latency_ms": 396.392
+}
